@@ -1,0 +1,55 @@
+{
+    "name": "shivam/laravel-delivery-tracker",
+    "description": "High-performance, cost-optimized real-time delivery tracking for Laravel with 98% Google Maps API savings",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "delivery",
+        "tracking",
+        "real-time",
+        "gps",
+        "location",
+        "websocket",
+        "google-maps",
+        "optimization",
+        "redis"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Shivam Kumar",
+            "email": "ojhashivam7414@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/redis": "^10.0|^11.0|^12.0",
+        "illuminate/broadcasting": "^10.0|^11.0|^12.0",
+        "predis/predis": "^2.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DeliveryTracker\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DeliveryTracker\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DeliveryTracker\\DeliveryTrackerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
